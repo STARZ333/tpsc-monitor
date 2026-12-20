@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T22:19:48+08:00",
+  "scraped_at": "2026-12-21T02:39:38+08:00",
   "centers": [
     {
       "code": "BTSC",
@@ -33,7 +33,7 @@
         "capacity": 250
       },
       "gym": {
-        "current": 12,
+        "current": 0,
         "capacity": 80
       }
     },
@@ -45,7 +45,7 @@
         "capacity": 200
       },
       "gym": {
-        "current": 37,
+        "current": 0,
         "capacity": 160
       }
     },
@@ -57,7 +57,7 @@
         "capacity": 200
       },
       "gym": {
-        "current": 11,
+        "current": 0,
         "capacity": 100
       }
     },
@@ -69,7 +69,7 @@
         "capacity": 200
       },
       "gym": {
-        "current": 78,
+        "current": 0,
         "capacity": 130
       }
     },
