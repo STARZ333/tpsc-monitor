@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-26T08:52:38+08:00",
+  "scraped_at": "2026-12-26T14:54:53+08:00",
   "centers": [
     {
       "code": "BTSC",
       "name": "北投運動中心",
       "pool": {
-        "current": 62,
+        "current": 11,
         "capacity": 200
       },
       "gym": {
-        "current": 26,
+        "current": 11,
         "capacity": 60
       }
     },
@@ -17,11 +17,11 @@
       "code": "DASC",
       "name": "大安運動中心",
       "pool": {
-        "current": 155,
+        "current": 77,
         "capacity": 250
       },
       "gym": {
-        "current": 28,
+        "current": 36,
         "capacity": 80
       }
     },
@@ -29,11 +29,11 @@
       "code": "DTSC",
       "name": "大同運動中心",
       "pool": {
-        "current": 116,
+        "current": 41,
         "capacity": 250
       },
       "gym": {
-        "current": 55,
+        "current": 63,
         "capacity": 80
       }
     },
@@ -41,11 +41,11 @@
       "code": "JJSC",
       "name": "中正運動中心",
       "pool": {
-        "current": 101,
+        "current": 76,
         "capacity": 200
       },
       "gym": {
-        "current": 56,
+        "current": 65,
         "capacity": 160
       }
     },
@@ -53,11 +53,11 @@
       "code": "NGSC",
       "name": "南港運動中心",
       "pool": {
-        "current": 113,
+        "current": 56,
         "capacity": 200
       },
       "gym": {
-        "current": 50,
+        "current": 63,
         "capacity": 100
       }
     },
@@ -65,11 +65,11 @@
       "code": "NHSC",
       "name": "內湖運動中心",
       "pool": {
-        "current": 122,
+        "current": 41,
         "capacity": 200
       },
       "gym": {
-        "current": 65,
+        "current": 75,
         "capacity": 130
       }
     },
@@ -77,11 +77,11 @@
       "code": "SSSC",
       "name": "松山運動中心",
       "pool": {
-        "current": 171,
+        "current": 85,
         "capacity": 400
       },
       "gym": {
-        "current": 47,
+        "current": 85,
         "capacity": 100
       }
     },
@@ -89,11 +89,11 @@
       "code": "WSSC",
       "name": "文山運動中心",
       "pool": {
-        "current": 74,
+        "current": 51,
         "capacity": 200
       },
       "gym": {
-        "current": 27,
+        "current": 22,
         "capacity": 110
       }
     },
